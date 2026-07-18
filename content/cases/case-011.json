@@ -1,0 +1,669 @@
+{
+  "id": "case-011",
+  "caseNumber": "011",
+  "title": "La vitrina rota",
+  "level": 1,
+  "status": "Expediente sin cerrar",
+  "location": "Comisaría",
+  "victim": "El Coleccionista",
+  "report": "Durante una noche de lluvia, el coleccionista fue hallado sin vida cuando la comisaría ya estaba cerrada. Nadie recordaba haber visto entrar a un extraño, pero todos escucharon un ruido breve cerca del calabozo. La víctima había descubierto una mentira antigua y dejó una pista escondida entre objetos cotidianos. El arma no apareció en el informe inicial y varios testigos dieron coartadas demasiado perfectas. La policía archivó el caso sin resolver. Ahora te toca reconstruir qué pasó y quién movió la última pieza.",
+  "objective": {
+    "find": [
+      "asesino",
+      "arma",
+      "escena"
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "A",
+        "L",
+        "A",
+        "S",
+        "E",
+        "L",
+        "L",
+        "O",
+        "C",
+        "H"
+      ],
+      [
+        "B",
+        "L",
+        "A",
+        "E",
+        "I",
+        "O",
+        "C",
+        "N",
+        "A",
+        "U"
+      ],
+      [
+        "A",
+        "T",
+        "R",
+        "C",
+        "C",
+        "C",
+        "O",
+        "H",
+        "L",
+        "E"
+      ],
+      [
+        "N",
+        "E",
+        "C",
+        "R",
+        "A",
+        "E",
+        "A",
+        "U",
+        "A",
+        "L"
+      ],
+      [
+        "I",
+        "S",
+        "H",
+        "E",
+        "R",
+        "L",
+        "R",
+        "E",
+        "B",
+        "L"
+      ],
+      [
+        "L",
+        "T",
+        "I",
+        "T",
+        "T",
+        "D",
+        "T",
+        "L",
+        "O",
+        "A"
+      ],
+      [
+        "L",
+        "I",
+        "V",
+        "O",
+        "A",
+        "A",
+        "A",
+        "L",
+        "Z",
+        "S"
+      ],
+      [
+        "O",
+        "G",
+        "O",
+        "O",
+        "Z",
+        "O",
+        "D",
+        "A",
+        "O",
+        "E"
+      ],
+      [
+        "N",
+        "O",
+        "T",
+        "A",
+        "P",
+        "L",
+        "A",
+        "C",
+        "A",
+        "C"
+      ],
+      [
+        "A",
+        "A",
+        "L",
+        "A",
+        "R",
+        "M",
+        "A",
+        "C",
+        "L",
+        "O"
+      ]
+    ],
+    "words": [
+      "HUELLAS",
+      "DARIO",
+      "ARCHIVO",
+      "COARTADA",
+      "TESTIGO",
+      "ANILLO",
+      "ECO",
+      "HUELLA",
+      "SELLO",
+      "CALABOZO",
+      "ALARMA",
+      "SECRETO",
+      "CELDA",
+      "NOTA",
+      "CARTA",
+      "PLACA"
+    ],
+    "wordPatterns": [
+      "HUELLAS",
+      "DA_IO",
+      "ARCHIVO",
+      "COARTADA",
+      "TESTI_O",
+      "ANILLO",
+      "ECO",
+      "HUEL_A",
+      "SELLO",
+      "CALABOZO",
+      "ALAR_A",
+      "SECRETO",
+      "CELDA",
+      "NOTA",
+      "CARTA",
+      "PLACA"
+    ],
+    "entries": [
+      {
+        "pattern": "HUELLAS",
+        "answer": "HUELLAS",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 9
+          },
+          {
+            "row": 1,
+            "col": 9
+          },
+          {
+            "row": 2,
+            "col": 9
+          },
+          {
+            "row": 3,
+            "col": 9
+          },
+          {
+            "row": 4,
+            "col": 9
+          },
+          {
+            "row": 5,
+            "col": 9
+          },
+          {
+            "row": 6,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "DA_IO",
+        "answer": "DARIO",
+        "presentInGrid": false,
+        "path": []
+      },
+      {
+        "pattern": "ARCHIVO",
+        "answer": "ARCHIVO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 2
+          },
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 2
+          },
+          {
+            "row": 4,
+            "col": 2
+          },
+          {
+            "row": 5,
+            "col": 2
+          },
+          {
+            "row": 6,
+            "col": 2
+          },
+          {
+            "row": 7,
+            "col": 2
+          }
+        ]
+      },
+      {
+        "pattern": "COARTADA",
+        "answer": "COARTADA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 6
+          },
+          {
+            "row": 2,
+            "col": 6
+          },
+          {
+            "row": 3,
+            "col": 6
+          },
+          {
+            "row": 4,
+            "col": 6
+          },
+          {
+            "row": 5,
+            "col": 6
+          },
+          {
+            "row": 6,
+            "col": 6
+          },
+          {
+            "row": 7,
+            "col": 6
+          },
+          {
+            "row": 8,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "TESTI_O",
+        "answer": "TESTIGO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 1
+          },
+          {
+            "row": 7,
+            "col": 1
+          },
+          {
+            "row": 8,
+            "col": 1
+          }
+        ]
+      },
+      {
+        "pattern": "ANILLO",
+        "answer": "ANILLO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 0
+          },
+          {
+            "row": 6,
+            "col": 0
+          },
+          {
+            "row": 7,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "ECO",
+        "answer": "ECO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 3,
+            "col": 5
+          },
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 1,
+            "col": 5
+          }
+        ]
+      },
+      {
+        "pattern": "HUEL_A",
+        "answer": "HUELLA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 9
+          },
+          {
+            "row": 1,
+            "col": 9
+          },
+          {
+            "row": 2,
+            "col": 9
+          },
+          {
+            "row": 3,
+            "col": 9
+          },
+          {
+            "row": 4,
+            "col": 9
+          },
+          {
+            "row": 5,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "SELLO",
+        "answer": "SELLO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 0,
+            "col": 4
+          },
+          {
+            "row": 0,
+            "col": 5
+          },
+          {
+            "row": 0,
+            "col": 6
+          },
+          {
+            "row": 0,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "CALABOZO",
+        "answer": "CALABOZO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 8
+          },
+          {
+            "row": 1,
+            "col": 8
+          },
+          {
+            "row": 2,
+            "col": 8
+          },
+          {
+            "row": 3,
+            "col": 8
+          },
+          {
+            "row": 4,
+            "col": 8
+          },
+          {
+            "row": 5,
+            "col": 8
+          },
+          {
+            "row": 6,
+            "col": 8
+          },
+          {
+            "row": 7,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "ALAR_A",
+        "answer": "ALARMA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 9,
+            "col": 1
+          },
+          {
+            "row": 9,
+            "col": 2
+          },
+          {
+            "row": 9,
+            "col": 3
+          },
+          {
+            "row": 9,
+            "col": 4
+          },
+          {
+            "row": 9,
+            "col": 5
+          },
+          {
+            "row": 9,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "SECRETO",
+        "answer": "SECRETO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 1,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 4,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 3
+          }
+        ]
+      },
+      {
+        "pattern": "CELDA",
+        "answer": "CELDA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 3,
+            "col": 5
+          },
+          {
+            "row": 4,
+            "col": 5
+          },
+          {
+            "row": 5,
+            "col": 5
+          },
+          {
+            "row": 6,
+            "col": 5
+          }
+        ]
+      },
+      {
+        "pattern": "NOTA",
+        "answer": "NOTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 8,
+            "col": 0
+          },
+          {
+            "row": 8,
+            "col": 1
+          },
+          {
+            "row": 8,
+            "col": 2
+          },
+          {
+            "row": 8,
+            "col": 3
+          }
+        ]
+      },
+      {
+        "pattern": "CARTA",
+        "answer": "CARTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 4
+          },
+          {
+            "row": 3,
+            "col": 4
+          },
+          {
+            "row": 4,
+            "col": 4
+          },
+          {
+            "row": 5,
+            "col": 4
+          },
+          {
+            "row": 6,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "pattern": "PLACA",
+        "answer": "PLACA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 8,
+            "col": 4
+          },
+          {
+            "row": 8,
+            "col": 5
+          },
+          {
+            "row": 8,
+            "col": 6
+          },
+          {
+            "row": 8,
+            "col": 7
+          },
+          {
+            "row": 8,
+            "col": 8
+          }
+        ]
+      }
+    ],
+    "missingWordRole": "killer"
+  },
+  "solution": {
+    "killer": "Darío",
+    "weapon": "Anillo",
+    "scene": "Calabozo"
+  },
+  "finalExplanation": "Caso cerrado: Darío fue responsable. El anillo fue el arma y el crimen ocurrió en el calabozo de la comisaría.",
+  "source": {
+    "casePage": 21,
+    "puzzlePage": 22,
+    "solutionPage": 162,
+    "solutionSlot": 5
+  },
+  "importMeta": {
+    "status": "verified",
+    "gridMethod": "composite",
+    "patternsExtracted": 16,
+    "wordsPresentInGrid": 15,
+    "corrections": [
+      "Patrón A_IO restaurado visualmente como DA_IO y vinculado a la solución Darío"
+    ],
+    "warnings": []
+  }
+}

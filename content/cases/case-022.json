@@ -1,0 +1,657 @@
+{
+  "id": "case-022",
+  "caseNumber": "022",
+  "title": "Páginas arrancadas",
+  "level": 2,
+  "status": "Expediente sin cerrar",
+  "location": "Mercado",
+  "victim": "El Anticuario",
+  "report": "La policía archivó el caso sin resolver. Ahora te toca reconstruir qué pasó y quién movió la última pieza. La víctima había descubierto una mentira antigua y dejó una pista escondida entre objetos cotidianos. Nadie recordaba haber visto entrar a un extraño, pero todos escucharon un ruido breve cerca del puesto. Durante una noche de lluvia, el anticuario fue hallado sin vida cuando el mercado ya estaba cerrado. El arma no apareció en el informe inicial y varios testigos dieron coartadas demasiado perfectas.",
+  "objective": {
+    "find": [
+      "asesino",
+      "arma",
+      "escena"
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "N",
+        "O",
+        "T",
+        "A",
+        "C",
+        "L",
+        "A",
+        "R",
+        "A",
+        "T"
+      ],
+      [
+        "P",
+        "P",
+        "R",
+        "E",
+        "G",
+        "O",
+        "N",
+        "E",
+        "C",
+        "B"
+      ],
+      [
+        "A",
+        "A",
+        "R",
+        "U",
+        "M",
+        "O",
+        "R",
+        "C",
+        "P",
+        "A"
+      ],
+      [
+        "S",
+        "C",
+        "A",
+        "N",
+        "A",
+        "S",
+        "T",
+        "O",
+        "M",
+        "L"
+      ],
+      [
+        "O",
+        "S",
+        "O",
+        "M",
+        "B",
+        "R",
+        "A",
+        "A",
+        "O",
+        "A"
+      ],
+      [
+        "S",
+        "C",
+        "A",
+        "R",
+        "T",
+        "A",
+        "L",
+        "R",
+        "N",
+        "N"
+      ],
+      [
+        "E",
+        "F",
+        "R",
+        "U",
+        "T",
+        "A",
+        "S",
+        "T",
+        "E",
+        "Z"
+      ],
+      [
+        "T",
+        "O",
+        "L",
+        "D",
+        "O",
+        "O",
+        "A",
+        "A",
+        "D",
+        "A"
+      ],
+      [
+        "S",
+        "P",
+        "U",
+        "E",
+        "S",
+        "T",
+        "O",
+        "D",
+        "A",
+        "U"
+      ],
+      [
+        "V",
+        "E",
+        "N",
+        "T",
+        "A",
+        "N",
+        "A",
+        "A",
+        "S",
+        "R"
+      ]
+    ],
+    "words": [
+      "PASOS",
+      "PREGON",
+      "ECO",
+      "COARTADA",
+      "CLARA",
+      "NOTA",
+      "LIMA",
+      "BALANZA",
+      "MONEDAS",
+      "FRUTAS",
+      "CARTA",
+      "VENTANA",
+      "SOMBRA",
+      "TOLDO",
+      "RUMOR",
+      "CANASTO"
+    ],
+    "wordPatterns": [
+      "PASOS",
+      "PRE_ON",
+      "ECO",
+      "COARTADA",
+      "C_ARA",
+      "NOTA",
+      "LIMA",
+      "BALAN_A",
+      "MONEDAS",
+      "FRUTAS",
+      "CA_TA",
+      "VENTANA",
+      "SOMBRA",
+      "TO_DO",
+      "RUMOR",
+      "CANASTO"
+    ],
+    "entries": [
+      {
+        "pattern": "PASOS",
+        "answer": "PASOS",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "PRE_ON",
+        "answer": "PREGON",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 1
+          },
+          {
+            "row": 1,
+            "col": 2
+          },
+          {
+            "row": 1,
+            "col": 3
+          },
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 1,
+            "col": 5
+          },
+          {
+            "row": 1,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "ECO",
+        "answer": "ECO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 7
+          },
+          {
+            "row": 2,
+            "col": 7
+          },
+          {
+            "row": 3,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "COARTADA",
+        "answer": "COARTADA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 7
+          },
+          {
+            "row": 3,
+            "col": 7
+          },
+          {
+            "row": 4,
+            "col": 7
+          },
+          {
+            "row": 5,
+            "col": 7
+          },
+          {
+            "row": 6,
+            "col": 7
+          },
+          {
+            "row": 7,
+            "col": 7
+          },
+          {
+            "row": 8,
+            "col": 7
+          },
+          {
+            "row": 9,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "C_ARA",
+        "answer": "CLARA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 4
+          },
+          {
+            "row": 0,
+            "col": 5
+          },
+          {
+            "row": 0,
+            "col": 6
+          },
+          {
+            "row": 0,
+            "col": 7
+          },
+          {
+            "row": 0,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "NOTA",
+        "answer": "NOTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 0,
+            "col": 1
+          },
+          {
+            "row": 0,
+            "col": 2
+          },
+          {
+            "row": 0,
+            "col": 3
+          }
+        ]
+      },
+      {
+        "pattern": "LIMA",
+        "answer": "LIMA",
+        "presentInGrid": false,
+        "path": []
+      },
+      {
+        "pattern": "BALAN_A",
+        "answer": "BALANZA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 9
+          },
+          {
+            "row": 2,
+            "col": 9
+          },
+          {
+            "row": 3,
+            "col": 9
+          },
+          {
+            "row": 4,
+            "col": 9
+          },
+          {
+            "row": 5,
+            "col": 9
+          },
+          {
+            "row": 6,
+            "col": 9
+          },
+          {
+            "row": 7,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "MONEDAS",
+        "answer": "MONEDAS",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 3,
+            "col": 8
+          },
+          {
+            "row": 4,
+            "col": 8
+          },
+          {
+            "row": 5,
+            "col": 8
+          },
+          {
+            "row": 6,
+            "col": 8
+          },
+          {
+            "row": 7,
+            "col": 8
+          },
+          {
+            "row": 8,
+            "col": 8
+          },
+          {
+            "row": 9,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "FRUTAS",
+        "answer": "FRUTAS",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 6,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 2
+          },
+          {
+            "row": 6,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 4
+          },
+          {
+            "row": 6,
+            "col": 5
+          },
+          {
+            "row": 6,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "CA_TA",
+        "answer": "CARTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 2
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 4
+          },
+          {
+            "row": 5,
+            "col": 5
+          }
+        ]
+      },
+      {
+        "pattern": "VENTANA",
+        "answer": "VENTANA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 9,
+            "col": 0
+          },
+          {
+            "row": 9,
+            "col": 1
+          },
+          {
+            "row": 9,
+            "col": 2
+          },
+          {
+            "row": 9,
+            "col": 3
+          },
+          {
+            "row": 9,
+            "col": 4
+          },
+          {
+            "row": 9,
+            "col": 5
+          },
+          {
+            "row": 9,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "SOMBRA",
+        "answer": "SOMBRA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 2
+          },
+          {
+            "row": 4,
+            "col": 3
+          },
+          {
+            "row": 4,
+            "col": 4
+          },
+          {
+            "row": 4,
+            "col": 5
+          },
+          {
+            "row": 4,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "TO_DO",
+        "answer": "TOLDO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 7,
+            "col": 0
+          },
+          {
+            "row": 7,
+            "col": 1
+          },
+          {
+            "row": 7,
+            "col": 2
+          },
+          {
+            "row": 7,
+            "col": 3
+          },
+          {
+            "row": 7,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "pattern": "RUMOR",
+        "answer": "RUMOR",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 2,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "CANASTO",
+        "answer": "CANASTO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 3,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 4
+          },
+          {
+            "row": 3,
+            "col": 5
+          },
+          {
+            "row": 3,
+            "col": 6
+          },
+          {
+            "row": 3,
+            "col": 7
+          }
+        ]
+      }
+    ],
+    "missingWordRole": "weapon"
+  },
+  "solution": {
+    "killer": "Clara",
+    "weapon": "Lima",
+    "scene": "Puesto"
+  },
+  "finalExplanation": "Caso cerrado: Clara fue la responsable. La lima fue el arma y el crimen ocurrió en el puesto del mercado.",
+  "source": {
+    "casePage": 43,
+    "puzzlePage": 44,
+    "solutionPage": 164,
+    "solutionSlot": 4
+  },
+  "importMeta": {
+    "status": "verified",
+    "gridMethod": "composite",
+    "patternsExtracted": 16,
+    "wordsPresentInGrid": 15,
+    "corrections": [
+      "LIMA se conservó como la palabra ausente indicada por el libro"
+    ],
+    "warnings": []
+  }
+}

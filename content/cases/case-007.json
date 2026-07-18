@@ -1,0 +1,662 @@
+{
+  "id": "case-007",
+  "caseNumber": "007",
+  "title": "La apuesta negra",
+  "level": 1,
+  "status": "Expediente sin cerrar",
+  "location": "Biblioteca",
+  "victim": "El Joyero",
+  "report": "Durante una noche de lluvia, el joyero fue hallado sin vida cuando la biblioteca ya estaba cerrada. La víctima había descubierto una mentira antigua y dejó una pista escondida entre objetos cotidianos. El arma no apareció en el informe inicial y varios testigos dieron coartadas demasiado perfectas. La policía archivó el caso sin resolver. Ahora te toca reconstruir qué pasó y quién movió la última pieza. Nadie recordaba haber visto entrar a un extraño, pero todos escucharon un ruido breve cerca del archivo.",
+  "objective": {
+    "find": [
+      "asesino",
+      "arma",
+      "escena"
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "H",
+        "G",
+        "A",
+        "S",
+        "V",
+        "H",
+        "U",
+        "G",
+        "O",
+        "I"
+      ],
+      [
+        "V",
+        "A",
+        "L",
+        "I",
+        "E",
+        "C",
+        "O",
+        "U",
+        "E",
+        "N"
+      ],
+      [
+        "P",
+        "R",
+        "A",
+        "L",
+        "N",
+        "P",
+        "L",
+        "C",
+        "S",
+        "D"
+      ],
+      [
+        "A",
+        "C",
+        "R",
+        "E",
+        "T",
+        "U",
+        "E",
+        "O",
+        "T",
+        "I"
+      ],
+      [
+        "P",
+        "H",
+        "M",
+        "N",
+        "A",
+        "E",
+        "C",
+        "A",
+        "A",
+        "C"
+      ],
+      [
+        "E",
+        "I",
+        "A",
+        "C",
+        "N",
+        "R",
+        "T",
+        "R",
+        "N",
+        "E"
+      ],
+      [
+        "L",
+        "V",
+        "P",
+        "I",
+        "A",
+        "T",
+        "O",
+        "T",
+        "T",
+        "N"
+      ],
+      [
+        "C",
+        "O",
+        "A",
+        "O",
+        "H",
+        "A",
+        "R",
+        "A",
+        "E",
+        "O"
+      ],
+      [
+        "O",
+        "A",
+        "T",
+        "O",
+        "M",
+        "O",
+        "I",
+        "D",
+        "O",
+        "T"
+      ],
+      [
+        "S",
+        "O",
+        "S",
+        "P",
+        "E",
+        "C",
+        "H",
+        "A",
+        "R",
+        "A"
+      ]
+    ],
+    "words": [
+      "HUGO",
+      "ANILLO",
+      "SILENCIO",
+      "ESTANTE",
+      "PUERTA",
+      "MAPA",
+      "TOMO",
+      "SOSPECHA",
+      "VENTANA",
+      "ECO",
+      "LECTOR",
+      "COARTADA",
+      "PAPEL",
+      "INDICE",
+      "NOTA",
+      "ARCHIVO"
+    ],
+    "wordPatterns": [
+      "HUGO",
+      "ANIL_O",
+      "SILENCIO",
+      "ESTANTE",
+      "PUER_A",
+      "MAPA",
+      "TOMO",
+      "SO_PECHA",
+      "VENTANA",
+      "ECO",
+      "LE_TOR",
+      "COARTADA",
+      "PAPEL",
+      "IN_ICE",
+      "NOTA",
+      "ARCHIVO"
+    ],
+    "entries": [
+      {
+        "pattern": "HUGO",
+        "answer": "HUGO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 5
+          },
+          {
+            "row": 0,
+            "col": 6
+          },
+          {
+            "row": 0,
+            "col": 7
+          },
+          {
+            "row": 0,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "ANIL_O",
+        "answer": "ANILLO",
+        "presentInGrid": false,
+        "path": []
+      },
+      {
+        "pattern": "SILENCIO",
+        "answer": "SILENCIO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 1,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 4,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 3
+          },
+          {
+            "row": 7,
+            "col": 3
+          }
+        ]
+      },
+      {
+        "pattern": "ESTANTE",
+        "answer": "ESTANTE",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 8
+          },
+          {
+            "row": 2,
+            "col": 8
+          },
+          {
+            "row": 3,
+            "col": 8
+          },
+          {
+            "row": 4,
+            "col": 8
+          },
+          {
+            "row": 5,
+            "col": 8
+          },
+          {
+            "row": 6,
+            "col": 8
+          },
+          {
+            "row": 7,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "PUER_A",
+        "answer": "PUERTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 3,
+            "col": 5
+          },
+          {
+            "row": 4,
+            "col": 5
+          },
+          {
+            "row": 5,
+            "col": 5
+          },
+          {
+            "row": 6,
+            "col": 5
+          },
+          {
+            "row": 7,
+            "col": 5
+          }
+        ]
+      },
+      {
+        "pattern": "MAPA",
+        "answer": "MAPA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 2
+          },
+          {
+            "row": 5,
+            "col": 2
+          },
+          {
+            "row": 6,
+            "col": 2
+          },
+          {
+            "row": 7,
+            "col": 2
+          }
+        ]
+      },
+      {
+        "pattern": "TOMO",
+        "answer": "TOMO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 8,
+            "col": 2
+          },
+          {
+            "row": 8,
+            "col": 3
+          },
+          {
+            "row": 8,
+            "col": 4
+          },
+          {
+            "row": 8,
+            "col": 5
+          }
+        ]
+      },
+      {
+        "pattern": "SO_PECHA",
+        "answer": "SOSPECHA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 9,
+            "col": 0
+          },
+          {
+            "row": 9,
+            "col": 1
+          },
+          {
+            "row": 9,
+            "col": 2
+          },
+          {
+            "row": 9,
+            "col": 3
+          },
+          {
+            "row": 9,
+            "col": 4
+          },
+          {
+            "row": 9,
+            "col": 5
+          },
+          {
+            "row": 9,
+            "col": 6
+          },
+          {
+            "row": 9,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "VENTANA",
+        "answer": "VENTANA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 4
+          },
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 4
+          },
+          {
+            "row": 3,
+            "col": 4
+          },
+          {
+            "row": 4,
+            "col": 4
+          },
+          {
+            "row": 5,
+            "col": 4
+          },
+          {
+            "row": 6,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "pattern": "ECO",
+        "answer": "ECO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 1,
+            "col": 5
+          },
+          {
+            "row": 1,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "LE_TOR",
+        "answer": "LECTOR",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 6
+          },
+          {
+            "row": 3,
+            "col": 6
+          },
+          {
+            "row": 4,
+            "col": 6
+          },
+          {
+            "row": 5,
+            "col": 6
+          },
+          {
+            "row": 6,
+            "col": 6
+          },
+          {
+            "row": 7,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "COARTADA",
+        "answer": "COARTADA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 7
+          },
+          {
+            "row": 3,
+            "col": 7
+          },
+          {
+            "row": 4,
+            "col": 7
+          },
+          {
+            "row": 5,
+            "col": 7
+          },
+          {
+            "row": 6,
+            "col": 7
+          },
+          {
+            "row": 7,
+            "col": 7
+          },
+          {
+            "row": 8,
+            "col": 7
+          },
+          {
+            "row": 9,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "PAPEL",
+        "answer": "PAPEL",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 0
+          },
+          {
+            "row": 6,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "IN_ICE",
+        "answer": "INDICE",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 9
+          },
+          {
+            "row": 1,
+            "col": 9
+          },
+          {
+            "row": 2,
+            "col": 9
+          },
+          {
+            "row": 3,
+            "col": 9
+          },
+          {
+            "row": 4,
+            "col": 9
+          },
+          {
+            "row": 5,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "NOTA",
+        "answer": "NOTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 6,
+            "col": 9
+          },
+          {
+            "row": 7,
+            "col": 9
+          },
+          {
+            "row": 8,
+            "col": 9
+          },
+          {
+            "row": 9,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "ARCHIVO",
+        "answer": "ARCHIVO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 1
+          },
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 1
+          },
+          {
+            "row": 7,
+            "col": 1
+          }
+        ]
+      }
+    ],
+    "missingWordRole": "weapon"
+  },
+  "solution": {
+    "killer": "Hugo",
+    "weapon": "Anillo",
+    "scene": "Archivo"
+  },
+  "finalExplanation": "Caso cerrado: Hugo fue responsable. El anillo fue el arma y el crimen ocurrió en el archivo de la biblioteca.",
+  "source": {
+    "casePage": 13,
+    "puzzlePage": 14,
+    "solutionPage": 162,
+    "solutionSlot": 1
+  },
+  "importMeta": {
+    "status": "verified",
+    "gridMethod": "cell-fallback",
+    "patternsExtracted": 16,
+    "wordsPresentInGrid": 15,
+    "corrections": [
+      "Patrón PUERR_A corregido visualmente a PUER_A",
+      "Celda Y corregida visualmente a V para formar ARCHIVO"
+    ],
+    "warnings": []
+  }
+}

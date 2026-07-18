@@ -1,0 +1,666 @@
+{
+  "id": "case-025",
+  "caseNumber": "025",
+  "title": "Aplauso final",
+  "level": 2,
+  "status": "Expediente sin cerrar",
+  "location": "Invernadero",
+  "victim": "La Enfermera",
+  "report": "El arma no apareció en el informe inicial y varios testigos dieron coartadas demasiado perfectas. La víctima había descubierto una mentira antigua y dejó una pista escondida entre objetos cotidianos. La policía archivó el caso sin resolver. Ahora te toca reconstruir qué pasó y quién movió la última pieza. Durante una noche de lluvia, la enfermera fue hallada sin vida cuando el invernadero ya estaba cerrado. Nadie recordaba haber visto entrar a un extraño, pero todos escucharon un ruido breve cerca del rosal.",
+  "objective": {
+    "find": [
+      "asesino",
+      "arma",
+      "escena"
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "F",
+        "I",
+        "R",
+        "M",
+        "A",
+        "C",
+        "E",
+        "T",
+        "A",
+        "S"
+      ],
+      [
+        "E",
+        "V",
+        "I",
+        "D",
+        "R",
+        "I",
+        "O",
+        "I",
+        "S",
+        "V"
+      ],
+      [
+        "C",
+        "N",
+        "G",
+        "A",
+        "N",
+        "O",
+        "C",
+        "H",
+        "E",
+        "E"
+      ],
+      [
+        "O",
+        "O",
+        "U",
+        "A",
+        "B",
+        "O",
+        "N",
+        "O",
+        "M",
+        "N"
+      ],
+      [
+        "D",
+        "S",
+        "A",
+        "P",
+        "O",
+        "D",
+        "A",
+        "R",
+        "I",
+        "T"
+      ],
+      [
+        "A",
+        "O",
+        "N",
+        "R",
+        "H",
+        "U",
+        "E",
+        "L",
+        "L",
+        "A"
+      ],
+      [
+        "N",
+        "M",
+        "T",
+        "A",
+        "T",
+        "L",
+        "L",
+        "D",
+        "L",
+        "N"
+      ],
+      [
+        "I",
+        "B",
+        "E",
+        "A",
+        "L",
+        "A",
+        "R",
+        "M",
+        "A",
+        "A"
+      ],
+      [
+        "E",
+        "R",
+        "U",
+        "M",
+        "O",
+        "R",
+        "D",
+        "R",
+        "S",
+        "O"
+      ],
+      [
+        "L",
+        "A",
+        "R",
+        "O",
+        "S",
+        "A",
+        "L",
+        "A",
+        "S",
+        "E"
+      ]
+    ],
+    "words": [
+      "MACETAS",
+      "GUANTE",
+      "COARTADA",
+      "NOCHE",
+      "SEMILLAS",
+      "PODAR",
+      "SOMBRA",
+      "HUELLA",
+      "VENTANA",
+      "VIDRIO",
+      "DANIEL",
+      "ROSAL",
+      "ECO",
+      "ABONO",
+      "TIJERA",
+      "RUMOR"
+    ],
+    "wordPatterns": [
+      "MACETAS",
+      "GUA_TE",
+      "COARTADA",
+      "NOCHE",
+      "SEMI_LAS",
+      "PODAR",
+      "SOMBRA",
+      "HUEL_A",
+      "VENTANA",
+      "VIDRIO",
+      "DA_IEL",
+      "ROSAL",
+      "ECO",
+      "A_ONO",
+      "TIJERA",
+      "RUMOR"
+    ],
+    "entries": [
+      {
+        "pattern": "MACETAS",
+        "answer": "MACETAS",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 0,
+            "col": 4
+          },
+          {
+            "row": 0,
+            "col": 5
+          },
+          {
+            "row": 0,
+            "col": 6
+          },
+          {
+            "row": 0,
+            "col": 7
+          },
+          {
+            "row": 0,
+            "col": 8
+          },
+          {
+            "row": 0,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "GUA_TE",
+        "answer": "GUANTE",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 2
+          },
+          {
+            "row": 4,
+            "col": 2
+          },
+          {
+            "row": 5,
+            "col": 2
+          },
+          {
+            "row": 6,
+            "col": 2
+          },
+          {
+            "row": 7,
+            "col": 2
+          }
+        ]
+      },
+      {
+        "pattern": "COARTADA",
+        "answer": "COARTADA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 2
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 4
+          },
+          {
+            "row": 7,
+            "col": 5
+          },
+          {
+            "row": 8,
+            "col": 6
+          },
+          {
+            "row": 9,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "NOCHE",
+        "answer": "NOCHE",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 2,
+            "col": 6
+          },
+          {
+            "row": 2,
+            "col": 7
+          },
+          {
+            "row": 2,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "SEMI_LAS",
+        "answer": "SEMILLAS",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 8
+          },
+          {
+            "row": 2,
+            "col": 8
+          },
+          {
+            "row": 3,
+            "col": 8
+          },
+          {
+            "row": 4,
+            "col": 8
+          },
+          {
+            "row": 5,
+            "col": 8
+          },
+          {
+            "row": 6,
+            "col": 8
+          },
+          {
+            "row": 7,
+            "col": 8
+          },
+          {
+            "row": 8,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "PODAR",
+        "answer": "PODAR",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 3
+          },
+          {
+            "row": 4,
+            "col": 4
+          },
+          {
+            "row": 4,
+            "col": 5
+          },
+          {
+            "row": 4,
+            "col": 6
+          },
+          {
+            "row": 4,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "SOMBRA",
+        "answer": "SOMBRA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 1
+          },
+          {
+            "row": 7,
+            "col": 1
+          },
+          {
+            "row": 8,
+            "col": 1
+          },
+          {
+            "row": 9,
+            "col": 1
+          }
+        ]
+      },
+      {
+        "pattern": "HUEL_A",
+        "answer": "HUELLA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 5,
+            "col": 4
+          },
+          {
+            "row": 5,
+            "col": 5
+          },
+          {
+            "row": 5,
+            "col": 6
+          },
+          {
+            "row": 5,
+            "col": 7
+          },
+          {
+            "row": 5,
+            "col": 8
+          },
+          {
+            "row": 5,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "VENTANA",
+        "answer": "VENTANA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 9
+          },
+          {
+            "row": 2,
+            "col": 9
+          },
+          {
+            "row": 3,
+            "col": 9
+          },
+          {
+            "row": 4,
+            "col": 9
+          },
+          {
+            "row": 5,
+            "col": 9
+          },
+          {
+            "row": 6,
+            "col": 9
+          },
+          {
+            "row": 7,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "VIDRIO",
+        "answer": "VIDRIO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 1
+          },
+          {
+            "row": 1,
+            "col": 2
+          },
+          {
+            "row": 1,
+            "col": 3
+          },
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 1,
+            "col": 5
+          },
+          {
+            "row": 1,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "DA_IEL",
+        "answer": "DANIEL",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 0
+          },
+          {
+            "row": 6,
+            "col": 0
+          },
+          {
+            "row": 7,
+            "col": 0
+          },
+          {
+            "row": 8,
+            "col": 0
+          },
+          {
+            "row": 9,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "ROSAL",
+        "answer": "ROSAL",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 9,
+            "col": 2
+          },
+          {
+            "row": 9,
+            "col": 3
+          },
+          {
+            "row": 9,
+            "col": 4
+          },
+          {
+            "row": 9,
+            "col": 5
+          },
+          {
+            "row": 9,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "ECO",
+        "answer": "ECO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "A_ONO",
+        "answer": "ABONO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 4
+          },
+          {
+            "row": 3,
+            "col": 5
+          },
+          {
+            "row": 3,
+            "col": 6
+          },
+          {
+            "row": 3,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "TIJERA",
+        "answer": "TIJERA",
+        "presentInGrid": false,
+        "path": []
+      },
+      {
+        "pattern": "RUMOR",
+        "answer": "RUMOR",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 8,
+            "col": 1
+          },
+          {
+            "row": 8,
+            "col": 2
+          },
+          {
+            "row": 8,
+            "col": 3
+          },
+          {
+            "row": 8,
+            "col": 4
+          },
+          {
+            "row": 8,
+            "col": 5
+          }
+        ]
+      }
+    ],
+    "missingWordRole": "weapon"
+  },
+  "solution": {
+    "killer": "Daniel",
+    "weapon": "Tijera",
+    "scene": "Rosal"
+  },
+  "finalExplanation": "Caso cerrado: Daniel fue el responsable. La tijera fue el arma y el crimen ocurrió junto al rosal, dentro del invernadero.",
+  "source": {
+    "casePage": 49,
+    "puzzlePage": 50,
+    "solutionPage": 165,
+    "solutionSlot": 1
+  },
+  "importMeta": {
+    "status": "verified",
+    "gridMethod": "cell-fallback",
+    "patternsExtracted": 16,
+    "wordsPresentInGrid": 15,
+    "corrections": [
+      "La celda Y se corrigió a V para restaurar VIDRIO",
+      "El patrón OCR DA_TEL se normalizó como DA_IEL"
+    ],
+    "warnings": []
+  }
+}

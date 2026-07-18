@@ -1,0 +1,52 @@
+{
+  "id": "case-001",
+  "caseNumber": "001",
+  "title": "La vitrina rota",
+  "level": 1,
+  "status": "Expediente sin cerrar",
+  "location": "Relojería",
+  "victim": "El Sereno",
+  "report": "La policía archivó el caso sin resolver. Ahora te toca reconstruir qué pasó y quién movió la última pieza. La víctima había descubierto una mentira antigua y dejó una pista escondida entre objetos cotidianos. Durante una noche de lluvia, el sereno fue hallado sin vida cuando la relojería ya estaba cerrada. El arma no apareció en el informe inicial y varios testigos dieron coartadas demasiado perfectas. Nadie recordaba haber visto entrar a un extraño, pero todos escucharon un ruido breve cerca del taller.",
+  "objective": {
+    "find": ["asesino", "arma", "escena"]
+  },
+  "wordSearch": {
+    "grid": [
+      ["R", "A", "H", "U", "E", "L", "L", "A", "S", "L"],
+      ["L", "E", "T", "A", "L", "L", "E", "R", "E", "F"],
+      ["T", "I", "C", "T", "A", "C", "T", "I", "C", "R"],
+      ["I", "C", "U", "E", "R", "D", "A", "C", "R", "A"],
+      ["N", "L", "S", "O", "M", "B", "R", "A", "E", "S"],
+      ["O", "R", "U", "B", "I", "E", "S", "R", "T", "E"],
+      ["C", "O", "R", "R", "E", "A", "S", "T", "O", "M"],
+      ["H", "V", "C", "O", "A", "R", "T", "A", "D", "A"],
+      ["E", "E", "C", "O", "R", "U", "M", "O", "R", "P"],
+      ["A", "T", "E", "S", "T", "I", "G", "O", "S", "A"]
+    ],
+    "words": [
+      "FRASE",
+      "CORREAS",
+      "SECRETO",
+      "TICTAC",
+      "COARTADA",
+      "SOMBRA",
+      "TALLER",
+      "TESTIGO",
+      "ECO",
+      "CARTA",
+      "CUERDA",
+      "NOCHE",
+      "LLAVE",
+      "HUELLA",
+      "MAPA",
+      "RUMOR"
+    ],
+    "missingWordRole": "weapon"
+  },
+  "solution": {
+    "killer": "Silvia",
+    "weapon": "Llave",
+    "scene": "Taller"
+  },
+  "finalExplanation": "Caso resuelto: Silvia fue la responsable. La llave fue el arma y el crimen ocurrió en el taller de la relojería."
+}

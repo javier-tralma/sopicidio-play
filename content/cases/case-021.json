@@ -1,0 +1,681 @@
+{
+  "id": "case-021",
+  "caseNumber": "021",
+  "title": "Habitación trece",
+  "level": 2,
+  "status": "Expediente sin cerrar",
+  "location": "Hotel",
+  "victim": "La Repostera",
+  "report": "La policía archivó el caso sin resolver. Ahora te toca reconstruir qué pasó y quién movió la última pieza. La víctima había descubierto una mentira antigua y dejó una pista escondida entre objetos cotidianos. Durante una noche de lluvia, la repostera fue hallada sin vida cuando el hotel ya estaba cerrado. El arma no apareció en el informe inicial y varios testigos dieron coartadas demasiado perfectas. Nadie recordaba haber visto entrar a un extraño, pero todos escucharon un ruido breve cerca del lavadero.",
+  "objective": {
+    "find": [
+      "asesino",
+      "arma",
+      "escena"
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "T",
+        "C",
+        "C",
+        "A",
+        "M",
+        "A",
+        "R",
+        "E",
+        "R",
+        "A"
+      ],
+      [
+        "P",
+        "A",
+        "S",
+        "I",
+        "L",
+        "L",
+        "O",
+        "O",
+        "C",
+        "I"
+      ],
+      [
+        "R",
+        "J",
+        "L",
+        "L",
+        "A",
+        "V",
+        "E",
+        "S",
+        "A",
+        "A"
+      ],
+      [
+        "S",
+        "O",
+        "T",
+        "I",
+        "J",
+        "E",
+        "R",
+        "A",
+        "S",
+        "L"
+      ],
+      [
+        "E",
+        "N",
+        "I",
+        "P",
+        "A",
+        "S",
+        "O",
+        "S",
+        "C",
+        "A"
+      ],
+      [
+        "C",
+        "O",
+        "A",
+        "R",
+        "T",
+        "A",
+        "D",
+        "A",
+        "E",
+        "R"
+      ],
+      [
+        "R",
+        "T",
+        "M",
+        "A",
+        "L",
+        "E",
+        "T",
+        "A",
+        "N",
+        "M"
+      ],
+      [
+        "E",
+        "A",
+        "R",
+        "U",
+        "M",
+        "O",
+        "R",
+        "E",
+        "S",
+        "A"
+      ],
+      [
+        "T",
+        "H",
+        "U",
+        "E",
+        "L",
+        "L",
+        "A",
+        "A",
+        "O",
+        "L"
+      ],
+      [
+        "O",
+        "J",
+        "M",
+        "C",
+        "A",
+        "R",
+        "T",
+        "A",
+        "R",
+        "A"
+      ]
+    ],
+    "words": [
+      "PASOS",
+      "CAMARERA",
+      "TIJERA",
+      "HUELLA",
+      "SECRETO",
+      "COARTADA",
+      "MALETA",
+      "LLAVES",
+      "CAJON",
+      "PASILLO",
+      "ALARMA",
+      "LAVADERO",
+      "NOTA",
+      "CARTA",
+      "ASCENSOR",
+      "RUMOR"
+    ],
+    "wordPatterns": [
+      "PASOS",
+      "CAMARE_A",
+      "TIJERA",
+      "HUELLA",
+      "SECRE_O",
+      "COARTADA",
+      "MALETA",
+      "LLAVES",
+      "CAJON",
+      "PASILLO",
+      "ALA_MA",
+      "LAVADERO",
+      "NOTA",
+      "CAR_A",
+      "ASCENSOR",
+      "RUMOR"
+    ],
+    "entries": [
+      {
+        "pattern": "PASOS",
+        "answer": "PASOS",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 3
+          },
+          {
+            "row": 4,
+            "col": 4
+          },
+          {
+            "row": 4,
+            "col": 5
+          },
+          {
+            "row": 4,
+            "col": 6
+          },
+          {
+            "row": 4,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "CAMARE_A",
+        "answer": "CAMARERA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 2
+          },
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 0,
+            "col": 4
+          },
+          {
+            "row": 0,
+            "col": 5
+          },
+          {
+            "row": 0,
+            "col": 6
+          },
+          {
+            "row": 0,
+            "col": 7
+          },
+          {
+            "row": 0,
+            "col": 8
+          },
+          {
+            "row": 0,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "TIJERA",
+        "answer": "TIJERA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 3,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 4
+          },
+          {
+            "row": 3,
+            "col": 5
+          },
+          {
+            "row": 3,
+            "col": 6
+          },
+          {
+            "row": 3,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "HUELLA",
+        "answer": "HUELLA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 8,
+            "col": 1
+          },
+          {
+            "row": 8,
+            "col": 2
+          },
+          {
+            "row": 8,
+            "col": 3
+          },
+          {
+            "row": 8,
+            "col": 4
+          },
+          {
+            "row": 8,
+            "col": 5
+          },
+          {
+            "row": 8,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "SECRE_O",
+        "answer": "SECRETO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 0
+          },
+          {
+            "row": 6,
+            "col": 0
+          },
+          {
+            "row": 7,
+            "col": 0
+          },
+          {
+            "row": 8,
+            "col": 0
+          },
+          {
+            "row": 9,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "COARTADA",
+        "answer": "COARTADA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 5,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 2
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 4
+          },
+          {
+            "row": 5,
+            "col": 5
+          },
+          {
+            "row": 5,
+            "col": 6
+          },
+          {
+            "row": 5,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "MALETA",
+        "answer": "MALETA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 6,
+            "col": 2
+          },
+          {
+            "row": 6,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 4
+          },
+          {
+            "row": 6,
+            "col": 5
+          },
+          {
+            "row": 6,
+            "col": 6
+          },
+          {
+            "row": 6,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "LLAVES",
+        "answer": "LLAVES",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 2,
+            "col": 6
+          },
+          {
+            "row": 2,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "CAJON",
+        "answer": "CAJON",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 1
+          },
+          {
+            "row": 1,
+            "col": 1
+          },
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 1
+          }
+        ]
+      },
+      {
+        "pattern": "PASILLO",
+        "answer": "PASILLO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 0
+          },
+          {
+            "row": 1,
+            "col": 1
+          },
+          {
+            "row": 1,
+            "col": 2
+          },
+          {
+            "row": 1,
+            "col": 3
+          },
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 1,
+            "col": 5
+          },
+          {
+            "row": 1,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "ALA_MA",
+        "answer": "ALARMA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 9
+          },
+          {
+            "row": 3,
+            "col": 9
+          },
+          {
+            "row": 4,
+            "col": 9
+          },
+          {
+            "row": 5,
+            "col": 9
+          },
+          {
+            "row": 6,
+            "col": 9
+          },
+          {
+            "row": 7,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "LAVADERO",
+        "answer": "LAVADERO",
+        "presentInGrid": false,
+        "path": []
+      },
+      {
+        "pattern": "NOTA",
+        "answer": "NOTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 1
+          },
+          {
+            "row": 7,
+            "col": 1
+          }
+        ]
+      },
+      {
+        "pattern": "CAR_A",
+        "answer": "CARTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 9,
+            "col": 3
+          },
+          {
+            "row": 9,
+            "col": 4
+          },
+          {
+            "row": 9,
+            "col": 5
+          },
+          {
+            "row": 9,
+            "col": 6
+          },
+          {
+            "row": 9,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "ASCENSOR",
+        "answer": "ASCENSOR",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 8
+          },
+          {
+            "row": 3,
+            "col": 8
+          },
+          {
+            "row": 4,
+            "col": 8
+          },
+          {
+            "row": 5,
+            "col": 8
+          },
+          {
+            "row": 6,
+            "col": 8
+          },
+          {
+            "row": 7,
+            "col": 8
+          },
+          {
+            "row": 8,
+            "col": 8
+          },
+          {
+            "row": 9,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "RUMOR",
+        "answer": "RUMOR",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 7,
+            "col": 2
+          },
+          {
+            "row": 7,
+            "col": 3
+          },
+          {
+            "row": 7,
+            "col": 4
+          },
+          {
+            "row": 7,
+            "col": 5
+          },
+          {
+            "row": 7,
+            "col": 6
+          }
+        ]
+      }
+    ],
+    "missingWordRole": "scene"
+  },
+  "solution": {
+    "killer": "Camilo",
+    "weapon": "Tijera",
+    "scene": "Lavadero"
+  },
+  "finalExplanation": "Caso cerrado: Camilo fue el responsable. La tijera fue el arma y el crimen ocurrió en el lavadero del hotel.",
+  "source": {
+    "casePage": 41,
+    "puzzlePage": 42,
+    "solutionPage": 164,
+    "solutionSlot": 3
+  },
+  "importMeta": {
+    "status": "verified",
+    "gridMethod": "cell-fallback",
+    "patternsExtracted": 16,
+    "wordsPresentInGrid": 15,
+    "corrections": [
+      "La errata LAVES de la lista impresa se normalizó como LLAVES"
+    ],
+    "warnings": []
+  }
+}

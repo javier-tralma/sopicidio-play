@@ -1,0 +1,647 @@
+{
+  "id": "case-027",
+  "caseNumber": "027",
+  "title": "El secreto del marco",
+  "level": 2,
+  "status": "Expediente sin cerrar",
+  "location": "Comisaría",
+  "victim": "La Pianista",
+  "report": "El arma no apareció en el informe inicial y varios testigos dieron coartadas demasiado perfectas. La víctima había descubierto una mentira antigua y dejó una pista escondida entre objetos cotidianos. La policía archivó el caso sin resolver. Ahora te toca reconstruir qué pasó y quién movió la última pieza. Nadie recordaba haber visto entrar a un extraño, pero todos escucharon un ruido breve cerca del calabozo. Durante una noche de lluvia, la pianista fue hallada sin vida cuando la comisaría ya estaba cerrada.",
+  "objective": {
+    "find": [
+      "asesino",
+      "arma",
+      "escena"
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "R",
+        "S",
+        "A",
+        "P",
+        "O",
+        "Z",
+        "O",
+        "C",
+        "C",
+        "N"
+      ],
+      [
+        "U",
+        "U",
+        "E",
+        "L",
+        "L",
+        "A",
+        "U",
+        "I",
+        "O",
+        "G"
+      ],
+      [
+        "I",
+        "O",
+        "M",
+        "C",
+        "A",
+        "A",
+        "N",
+        "N",
+        "A",
+        "P"
+      ],
+      [
+        "D",
+        "N",
+        "L",
+        "O",
+        "R",
+        "R",
+        "C",
+        "T",
+        "R",
+        "U"
+      ],
+      [
+        "O",
+        "H",
+        "F",
+        "G",
+        "R",
+        "E",
+        "M",
+        "A",
+        "T",
+        "N"
+      ],
+      [
+        "C",
+        "U",
+        "P",
+        "O",
+        "A",
+        "L",
+        "T",
+        "A",
+        "A",
+        "Z"
+      ],
+      [
+        "E",
+        "E",
+        "F",
+        "I",
+        "R",
+        "M",
+        "A",
+        "O",
+        "D",
+        "O"
+      ],
+      [
+        "L",
+        "L",
+        "C",
+        "S",
+        "O",
+        "M",
+        "B",
+        "R",
+        "A",
+        "N"
+      ],
+      [
+        "D",
+        "L",
+        "S",
+        "O",
+        "S",
+        "P",
+        "E",
+        "C",
+        "H",
+        "A"
+      ],
+      [
+        "A",
+        "A",
+        "P",
+        "A",
+        "T",
+        "R",
+        "U",
+        "L",
+        "L",
+        "A"
+      ]
+    ],
+    "words": [
+      "ALARMA",
+      "CALABOZO",
+      "OLGA",
+      "CELDA",
+      "SOMBRA",
+      "ECO",
+      "INFORME",
+      "COARTADA",
+      "RUMOR",
+      "CINTA",
+      "PLACA",
+      "FIRMA",
+      "PUNZON",
+      "PATRULLA",
+      "RUIDO",
+      "HUELLA"
+    ],
+    "wordPatterns": [
+      "ALARMA",
+      "CALA_OZO",
+      "OLGA",
+      "CELDA",
+      "SOM_RA",
+      "ECO",
+      "INFORME",
+      "COARTA_A",
+      "RUMOR",
+      "CINTA",
+      "PLA_A",
+      "FIRMA",
+      "PUNZON",
+      "PATRU_LA",
+      "RUIDO",
+      "HUELLA"
+    ],
+    "entries": [
+      {
+        "pattern": "ALARMA",
+        "answer": "ALARMA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 2
+          },
+          {
+            "row": 1,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 4
+          },
+          {
+            "row": 3,
+            "col": 5
+          },
+          {
+            "row": 4,
+            "col": 6
+          },
+          {
+            "row": 5,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "CALA_OZO",
+        "answer": "CALABOZO",
+        "presentInGrid": false,
+        "path": []
+      },
+      {
+        "pattern": "OLGA",
+        "answer": "OLGA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 3,
+            "col": 2
+          },
+          {
+            "row": 4,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "pattern": "CELDA",
+        "answer": "CELDA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 5,
+            "col": 0
+          },
+          {
+            "row": 6,
+            "col": 0
+          },
+          {
+            "row": 7,
+            "col": 0
+          },
+          {
+            "row": 8,
+            "col": 0
+          },
+          {
+            "row": 9,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "SOM_RA",
+        "answer": "SOMBRA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 7,
+            "col": 3
+          },
+          {
+            "row": 7,
+            "col": 4
+          },
+          {
+            "row": 7,
+            "col": 5
+          },
+          {
+            "row": 7,
+            "col": 6
+          },
+          {
+            "row": 7,
+            "col": 7
+          },
+          {
+            "row": 7,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "ECO",
+        "answer": "ECO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 6,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "INFORME",
+        "answer": "INFORME",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 2
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 4
+          },
+          {
+            "row": 7,
+            "col": 5
+          },
+          {
+            "row": 8,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "COARTA_A",
+        "answer": "COARTADA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 8
+          },
+          {
+            "row": 1,
+            "col": 8
+          },
+          {
+            "row": 2,
+            "col": 8
+          },
+          {
+            "row": 3,
+            "col": 8
+          },
+          {
+            "row": 4,
+            "col": 8
+          },
+          {
+            "row": 5,
+            "col": 8
+          },
+          {
+            "row": 6,
+            "col": 8
+          },
+          {
+            "row": 7,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "RUMOR",
+        "answer": "RUMOR",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 1,
+            "col": 1
+          },
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 4,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "pattern": "CINTA",
+        "answer": "CINTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 7
+          },
+          {
+            "row": 1,
+            "col": 7
+          },
+          {
+            "row": 2,
+            "col": 7
+          },
+          {
+            "row": 3,
+            "col": 7
+          },
+          {
+            "row": 4,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "PLA_A",
+        "answer": "PLACA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 3,
+            "col": 6
+          },
+          {
+            "row": 4,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "FIRMA",
+        "answer": "FIRMA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 6,
+            "col": 2
+          },
+          {
+            "row": 6,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 4
+          },
+          {
+            "row": 6,
+            "col": 5
+          },
+          {
+            "row": 6,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "PUNZON",
+        "answer": "PUNZON",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 9
+          },
+          {
+            "row": 3,
+            "col": 9
+          },
+          {
+            "row": 4,
+            "col": 9
+          },
+          {
+            "row": 5,
+            "col": 9
+          },
+          {
+            "row": 6,
+            "col": 9
+          },
+          {
+            "row": 7,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "PATRU_LA",
+        "answer": "PATRULLA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 9,
+            "col": 2
+          },
+          {
+            "row": 9,
+            "col": 3
+          },
+          {
+            "row": 9,
+            "col": 4
+          },
+          {
+            "row": 9,
+            "col": 5
+          },
+          {
+            "row": 9,
+            "col": 6
+          },
+          {
+            "row": 9,
+            "col": 7
+          },
+          {
+            "row": 9,
+            "col": 8
+          },
+          {
+            "row": 9,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "RUIDO",
+        "answer": "RUIDO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 1,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "HUELLA",
+        "answer": "HUELLA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 1
+          },
+          {
+            "row": 7,
+            "col": 1
+          },
+          {
+            "row": 8,
+            "col": 1
+          },
+          {
+            "row": 9,
+            "col": 1
+          }
+        ]
+      }
+    ],
+    "missingWordRole": "scene"
+  },
+  "solution": {
+    "killer": "Olga",
+    "weapon": "Punzón",
+    "scene": "Calabozo"
+  },
+  "finalExplanation": "Caso cerrado: Olga fue la responsable. El punzón fue el arma y el crimen ocurrió en el calabozo, dentro de la comisaría.",
+  "source": {
+    "casePage": 53,
+    "puzzlePage": 54,
+    "solutionPage": 165,
+    "solutionSlot": 3
+  },
+  "importMeta": {
+    "status": "verified",
+    "gridMethod": "composite",
+    "patternsExtracted": 16,
+    "wordsPresentInGrid": 15,
+    "corrections": [],
+    "warnings": []
+  }
+}

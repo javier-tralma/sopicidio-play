@@ -1,0 +1,645 @@
+{
+  "id": "case-002",
+  "caseNumber": "002",
+  "title": "El puesto vacío",
+  "level": 1,
+  "status": "Expediente sin cerrar",
+  "location": "Monasterio",
+  "victim": "La Bibliotecaria",
+  "report": "El arma no apareció en el informe inicial y varios testigos dieron coartadas demasiado perfectas. La policía archivó el caso sin resolver. Ahora te toca reconstruir qué pasó y quién movió la última pieza. Durante una noche de lluvia, la bibliotecaria fue hallada sin vida cuando el monasterio ya estaba cerrado. Nadie recordaba haber visto entrar a un extraño, pero todos escucharon un ruido breve cerca de la cripta. La víctima había descubierto una mentira antigua y dejó una pista escondida entre objetos cotidianos.",
+  "objective": {
+    "find": [
+      "asesino",
+      "arma",
+      "escena"
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "C",
+        "A",
+        "S",
+        "E",
+        "C",
+        "R",
+        "E",
+        "T",
+        "O",
+        "V"
+      ],
+      [
+        "A",
+        "C",
+        "O",
+        "A",
+        "R",
+        "T",
+        "A",
+        "D",
+        "A",
+        "E"
+      ],
+      [
+        "R",
+        "H",
+        "U",
+        "E",
+        "L",
+        "L",
+        "A",
+        "A",
+        "M",
+        "L"
+      ],
+      [
+        "T",
+        "T",
+        "S",
+        "O",
+        "S",
+        "P",
+        "E",
+        "C",
+        "H",
+        "A"
+      ],
+      [
+        "A",
+        "S",
+        "I",
+        "L",
+        "E",
+        "N",
+        "C",
+        "I",
+        "O",
+        "S"
+      ],
+      [
+        "C",
+        "R",
+        "U",
+        "C",
+        "I",
+        "F",
+        "I",
+        "J",
+        "O",
+        "P"
+      ],
+      [
+        "R",
+        "L",
+        "M",
+        "A",
+        "R",
+        "T",
+        "I",
+        "L",
+        "L",
+        "O"
+      ],
+      [
+        "T",
+        "E",
+        "S",
+        "T",
+        "I",
+        "G",
+        "O",
+        "P",
+        "R",
+        "L"
+      ],
+      [
+        "I",
+        "O",
+        "L",
+        "J",
+        "A",
+        "R",
+        "D",
+        "I",
+        "N",
+        "V"
+      ],
+      [
+        "I",
+        "T",
+        "M",
+        "O",
+        "N",
+        "J",
+        "E",
+        "S",
+        "C",
+        "O"
+      ]
+    ],
+    "words": [
+      "JARDIN",
+      "VELAS",
+      "CARTA",
+      "SECRETO",
+      "TESTIGO",
+      "POLVO",
+      "MARTILLO",
+      "CRUCIFIJO",
+      "ADRIAN",
+      "HUELLA",
+      "SOSPECHA",
+      "COARTADA",
+      "SILENCIO",
+      "MONJES"
+    ],
+    "wordPatterns": [
+      "JARDIN",
+      "VE_AS",
+      "CARTA",
+      "SECRETO",
+      "TES_IGO",
+      "POLVO",
+      "MARTILLO",
+      "CRUCIFI_O",
+      "ADRIAN",
+      "HUELLA",
+      "SOSPE_HA",
+      "COARTADA",
+      "SI_ENCIO",
+      "MONJES"
+    ],
+    "entries": [
+      {
+        "pattern": "JARDIN",
+        "answer": "JARDIN",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 8,
+            "col": 3
+          },
+          {
+            "row": 8,
+            "col": 4
+          },
+          {
+            "row": 8,
+            "col": 5
+          },
+          {
+            "row": 8,
+            "col": 6
+          },
+          {
+            "row": 8,
+            "col": 7
+          },
+          {
+            "row": 8,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "VE_AS",
+        "answer": "VELAS",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 9
+          },
+          {
+            "row": 1,
+            "col": 9
+          },
+          {
+            "row": 2,
+            "col": 9
+          },
+          {
+            "row": 3,
+            "col": 9
+          },
+          {
+            "row": 4,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "CARTA",
+        "answer": "CARTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 1,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "SECRETO",
+        "answer": "SECRETO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 2
+          },
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 0,
+            "col": 4
+          },
+          {
+            "row": 0,
+            "col": 5
+          },
+          {
+            "row": 0,
+            "col": 6
+          },
+          {
+            "row": 0,
+            "col": 7
+          },
+          {
+            "row": 0,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "TES_IGO",
+        "answer": "TESTIGO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 7,
+            "col": 0
+          },
+          {
+            "row": 7,
+            "col": 1
+          },
+          {
+            "row": 7,
+            "col": 2
+          },
+          {
+            "row": 7,
+            "col": 3
+          },
+          {
+            "row": 7,
+            "col": 4
+          },
+          {
+            "row": 7,
+            "col": 5
+          },
+          {
+            "row": 7,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "POLVO",
+        "answer": "POLVO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 5,
+            "col": 9
+          },
+          {
+            "row": 6,
+            "col": 9
+          },
+          {
+            "row": 7,
+            "col": 9
+          },
+          {
+            "row": 8,
+            "col": 9
+          },
+          {
+            "row": 9,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "MARTILLO",
+        "answer": "MARTILLO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 6,
+            "col": 2
+          },
+          {
+            "row": 6,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 4
+          },
+          {
+            "row": 6,
+            "col": 5
+          },
+          {
+            "row": 6,
+            "col": 6
+          },
+          {
+            "row": 6,
+            "col": 7
+          },
+          {
+            "row": 6,
+            "col": 8
+          },
+          {
+            "row": 6,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "CRUCIFI_O",
+        "answer": "CRUCIFIJO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 5,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 2
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 4
+          },
+          {
+            "row": 5,
+            "col": 5
+          },
+          {
+            "row": 5,
+            "col": 6
+          },
+          {
+            "row": 5,
+            "col": 7
+          },
+          {
+            "row": 5,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "ADRIAN",
+        "answer": "ADRIAN",
+        "presentInGrid": false,
+        "path": []
+      },
+      {
+        "pattern": "HUELLA",
+        "answer": "HUELLA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 2,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "SOSPE_HA",
+        "answer": "SOSPECHA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 3,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 4
+          },
+          {
+            "row": 3,
+            "col": 5
+          },
+          {
+            "row": 3,
+            "col": 6
+          },
+          {
+            "row": 3,
+            "col": 7
+          },
+          {
+            "row": 3,
+            "col": 8
+          },
+          {
+            "row": 3,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "COARTADA",
+        "answer": "COARTADA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 1
+          },
+          {
+            "row": 1,
+            "col": 2
+          },
+          {
+            "row": 1,
+            "col": 3
+          },
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 1,
+            "col": 5
+          },
+          {
+            "row": 1,
+            "col": 6
+          },
+          {
+            "row": 1,
+            "col": 7
+          },
+          {
+            "row": 1,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "SI_ENCIO",
+        "answer": "SILENCIO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 2
+          },
+          {
+            "row": 4,
+            "col": 3
+          },
+          {
+            "row": 4,
+            "col": 4
+          },
+          {
+            "row": 4,
+            "col": 5
+          },
+          {
+            "row": 4,
+            "col": 6
+          },
+          {
+            "row": 4,
+            "col": 7
+          },
+          {
+            "row": 4,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "MONJES",
+        "answer": "MONJES",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 9,
+            "col": 2
+          },
+          {
+            "row": 9,
+            "col": 3
+          },
+          {
+            "row": 9,
+            "col": 4
+          },
+          {
+            "row": 9,
+            "col": 5
+          },
+          {
+            "row": 9,
+            "col": 6
+          },
+          {
+            "row": 9,
+            "col": 7
+          }
+        ]
+      }
+    ],
+    "missingWordRole": "killer"
+  },
+  "solution": {
+    "killer": "Adrián",
+    "weapon": "Martillo",
+    "scene": "Cripta"
+  },
+  "finalExplanation": "Caso resuelto: Adrián fue responsable. El martillo fue el arma y el crimen ocurrió en la cripta del monasterio.",
+  "source": {
+    "casePage": 3,
+    "puzzlePage": 4,
+    "solutionPage": 161,
+    "solutionSlot": 2
+  },
+  "importMeta": {
+    "status": "verified",
+    "gridMethod": "cell-fallback",
+    "patternsExtracted": 14,
+    "wordsPresentInGrid": 13,
+    "corrections": [],
+    "warnings": []
+  }
+}

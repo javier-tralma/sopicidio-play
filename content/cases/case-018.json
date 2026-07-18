@@ -1,0 +1,677 @@
+{
+  "id": "case-018",
+  "caseNumber": "018",
+  "title": "Silbato a medianoche",
+  "level": 1,
+  "status": "Expediente sin cerrar",
+  "location": "Monasterio",
+  "victim": "La Modista",
+  "report": "La policía archivó el caso sin resolver. Ahora te toca reconstruir qué pasó y quién movió la última pieza. La víctima había descubierto una mentira antigua y dejó una pista escondida entre objetos cotidianos. El arma no apareció en el informe inicial y varios testigos dieron coartadas demasiado perfectas. Nadie recordaba haber visto entrar a un extraño, pero todos escucharon un ruido breve cerca de la cripta. Durante una noche de lluvia, la modista fue hallada sin vida cuando el monasterio ya estaba cerrado.",
+  "objective": {
+    "find": [
+      "asesino",
+      "arma",
+      "escena"
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "T",
+        "L",
+        "T",
+        "E",
+        "S",
+        "T",
+        "I",
+        "G",
+        "O",
+        "L"
+      ],
+      [
+        "I",
+        "V",
+        "H",
+        "A",
+        "B",
+        "I",
+        "T",
+        "O",
+        "E",
+        "R"
+      ],
+      [
+        "N",
+        "S",
+        "E",
+        "C",
+        "R",
+        "E",
+        "T",
+        "O",
+        "V",
+        "U"
+      ],
+      [
+        "T",
+        "N",
+        "O",
+        "C",
+        "H",
+        "E",
+        "I",
+        "O",
+        "A",
+        "M"
+      ],
+      [
+        "A",
+        "A",
+        "M",
+        "A",
+        "R",
+        "T",
+        "I",
+        "L",
+        "L",
+        "O"
+      ],
+      [
+        "C",
+        "R",
+        "U",
+        "C",
+        "I",
+        "F",
+        "I",
+        "J",
+        "O",
+        "R"
+      ],
+      [
+        "H",
+        "U",
+        "E",
+        "L",
+        "L",
+        "A",
+        "E",
+        "T",
+        "R",
+        "N"
+      ],
+      [
+        "M",
+        "I",
+        "S",
+        "I",
+        "L",
+        "E",
+        "N",
+        "C",
+        "I",
+        "O"
+      ],
+      [
+        "A",
+        "D",
+        "C",
+        "A",
+        "M",
+        "P",
+        "A",
+        "N",
+        "A",
+        "T"
+      ],
+      [
+        "M",
+        "O",
+        "N",
+        "J",
+        "E",
+        "S",
+        "M",
+        "A",
+        "P",
+        "A"
+      ]
+    ],
+    "words": [
+      "CAMPANA",
+      "NOTA",
+      "RUIDO",
+      "RUMOR",
+      "SILENCIO",
+      "CRUCIFIJO",
+      "EVA",
+      "MARTILLO",
+      "CRIPTA",
+      "MONJES",
+      "SECRETO",
+      "HABITO",
+      "TINTA",
+      "TESTIGO",
+      "HUELLA",
+      "NOCHE"
+    ],
+    "wordPatterns": [
+      "CAMPANA",
+      "NOTA",
+      "RUIDO",
+      "RUMOR",
+      "SI_ENCIO",
+      "CRUCIFIJO",
+      "EVA",
+      "MARTIL_O",
+      "CRIPTA",
+      "MONJES",
+      "SEC_ETO",
+      "HABITO",
+      "TINTA",
+      "TESTI_O",
+      "HUELLA",
+      "NOCHE"
+    ],
+    "entries": [
+      {
+        "pattern": "CAMPANA",
+        "answer": "CAMPANA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 8,
+            "col": 2
+          },
+          {
+            "row": 8,
+            "col": 3
+          },
+          {
+            "row": 8,
+            "col": 4
+          },
+          {
+            "row": 8,
+            "col": 5
+          },
+          {
+            "row": 8,
+            "col": 6
+          },
+          {
+            "row": 8,
+            "col": 7
+          },
+          {
+            "row": 8,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "NOTA",
+        "answer": "NOTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 6,
+            "col": 9
+          },
+          {
+            "row": 7,
+            "col": 9
+          },
+          {
+            "row": 8,
+            "col": 9
+          },
+          {
+            "row": 9,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "RUIDO",
+        "answer": "RUIDO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 1
+          },
+          {
+            "row": 7,
+            "col": 1
+          },
+          {
+            "row": 8,
+            "col": 1
+          },
+          {
+            "row": 9,
+            "col": 1
+          }
+        ]
+      },
+      {
+        "pattern": "RUMOR",
+        "answer": "RUMOR",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 9
+          },
+          {
+            "row": 2,
+            "col": 9
+          },
+          {
+            "row": 3,
+            "col": 9
+          },
+          {
+            "row": 4,
+            "col": 9
+          },
+          {
+            "row": 5,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "SI_ENCIO",
+        "answer": "SILENCIO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 7,
+            "col": 2
+          },
+          {
+            "row": 7,
+            "col": 3
+          },
+          {
+            "row": 7,
+            "col": 4
+          },
+          {
+            "row": 7,
+            "col": 5
+          },
+          {
+            "row": 7,
+            "col": 6
+          },
+          {
+            "row": 7,
+            "col": 7
+          },
+          {
+            "row": 7,
+            "col": 8
+          },
+          {
+            "row": 7,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "CRUCIFIJO",
+        "answer": "CRUCIFIJO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 5,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 2
+          },
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 4
+          },
+          {
+            "row": 5,
+            "col": 5
+          },
+          {
+            "row": 5,
+            "col": 6
+          },
+          {
+            "row": 5,
+            "col": 7
+          },
+          {
+            "row": 5,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "EVA",
+        "answer": "EVA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 8
+          },
+          {
+            "row": 2,
+            "col": 8
+          },
+          {
+            "row": 3,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "MARTIL_O",
+        "answer": "MARTILLO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 2
+          },
+          {
+            "row": 4,
+            "col": 3
+          },
+          {
+            "row": 4,
+            "col": 4
+          },
+          {
+            "row": 4,
+            "col": 5
+          },
+          {
+            "row": 4,
+            "col": 6
+          },
+          {
+            "row": 4,
+            "col": 7
+          },
+          {
+            "row": 4,
+            "col": 8
+          },
+          {
+            "row": 4,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "CRIPTA",
+        "answer": "CRIPTA",
+        "presentInGrid": false,
+        "path": []
+      },
+      {
+        "pattern": "MONJES",
+        "answer": "MONJES",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 9,
+            "col": 0
+          },
+          {
+            "row": 9,
+            "col": 1
+          },
+          {
+            "row": 9,
+            "col": 2
+          },
+          {
+            "row": 9,
+            "col": 3
+          },
+          {
+            "row": 9,
+            "col": 4
+          },
+          {
+            "row": 9,
+            "col": 5
+          }
+        ]
+      },
+      {
+        "pattern": "SEC_ETO",
+        "answer": "SECRETO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 2,
+            "col": 2
+          },
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 2,
+            "col": 6
+          },
+          {
+            "row": 2,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "HABITO",
+        "answer": "HABITO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 2
+          },
+          {
+            "row": 1,
+            "col": 3
+          },
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 1,
+            "col": 5
+          },
+          {
+            "row": 1,
+            "col": 6
+          },
+          {
+            "row": 1,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "TINTA",
+        "answer": "TINTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 1,
+            "col": 0
+          },
+          {
+            "row": 2,
+            "col": 0
+          },
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "TESTI_O",
+        "answer": "TESTIGO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 2
+          },
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 0,
+            "col": 4
+          },
+          {
+            "row": 0,
+            "col": 5
+          },
+          {
+            "row": 0,
+            "col": 6
+          },
+          {
+            "row": 0,
+            "col": 7
+          },
+          {
+            "row": 0,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "HUELLA",
+        "answer": "HUELLA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 6,
+            "col": 0
+          },
+          {
+            "row": 6,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 2
+          },
+          {
+            "row": 6,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 4
+          },
+          {
+            "row": 6,
+            "col": 5
+          }
+        ]
+      },
+      {
+        "pattern": "NOCHE",
+        "answer": "NOCHE",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 3,
+            "col": 2
+          },
+          {
+            "row": 3,
+            "col": 3
+          },
+          {
+            "row": 3,
+            "col": 4
+          },
+          {
+            "row": 3,
+            "col": 5
+          }
+        ]
+      }
+    ],
+    "missingWordRole": "scene"
+  },
+  "solution": {
+    "killer": "Eva",
+    "weapon": "Martillo",
+    "scene": "Cripta"
+  },
+  "finalExplanation": "Caso cerrado: Eva fue responsable. El martillo fue el arma y el crimen ocurrió en la cripta del monasterio.",
+  "source": {
+    "casePage": 35,
+    "puzzlePage": 36,
+    "solutionPage": 163,
+    "solutionSlot": 6
+  },
+  "importMeta": {
+    "status": "verified",
+    "gridMethod": "cell-fallback",
+    "patternsExtracted": 16,
+    "wordsPresentInGrid": 15,
+    "corrections": [
+      "Solución 018 restaurada desde el solucionario visual"
+    ],
+    "warnings": []
+  }
+}

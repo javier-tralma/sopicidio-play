@@ -1,0 +1,635 @@
+{
+  "id": "case-026",
+  "caseNumber": "026",
+  "title": "Lluvia sobre mármol",
+  "level": 2,
+  "status": "Expediente sin cerrar",
+  "location": "Panadería",
+  "victim": "El Archivista",
+  "report": "La policía archivó el caso sin resolver. Ahora te toca reconstruir qué pasó y quién movió la última pieza. El arma no apareció en el informe inicial y varios testigos dieron coartadas demasiado perfectas. Durante una noche de lluvia, el archivista fue hallado sin vida cuando la panadería ya estaba cerrada. Nadie recordaba haber visto entrar a un extraño, pero todos escucharon un ruido breve cerca del horno. La víctima había descubierto una mentira antigua y dejó una pista escondida entre objetos cotidianos.",
+  "objective": {
+    "find": [
+      "asesino",
+      "arma",
+      "escena"
+    ]
+  },
+  "wordSearch": {
+    "grid": [
+      [
+        "N",
+        "P",
+        "E",
+        "C",
+        "O",
+        "R",
+        "T",
+        "E",
+        "Z",
+        "A"
+      ],
+      [
+        "L",
+        "I",
+        "M",
+        "A",
+        "R",
+        "U",
+        "M",
+        "O",
+        "R",
+        "A"
+      ],
+      [
+        "O",
+        "S",
+        "L",
+        "N",
+        "O",
+        "C",
+        "H",
+        "E",
+        "C",
+        "O"
+      ],
+      [
+        "M",
+        "T",
+        "A",
+        "Z",
+        "U",
+        "C",
+        "A",
+        "R",
+        "A",
+        "H"
+      ],
+      [
+        "B",
+        "A",
+        "N",
+        "D",
+        "E",
+        "J",
+        "A",
+        "R",
+        "R",
+        "O"
+      ],
+      [
+        "O",
+        "S",
+        "P",
+        "M",
+        "A",
+        "S",
+        "A",
+        "M",
+        "T",
+        "R"
+      ],
+      [
+        "L",
+        "E",
+        "V",
+        "A",
+        "D",
+        "U",
+        "R",
+        "A",
+        "A",
+        "N"
+      ],
+      [
+        "S",
+        "L",
+        "S",
+        "E",
+        "C",
+        "R",
+        "E",
+        "T",
+        "O",
+        "O"
+      ],
+      [
+        "O",
+        "L",
+        "H",
+        "R",
+        "O",
+        "D",
+        "I",
+        "L",
+        "L",
+        "O"
+      ],
+      [
+        "I",
+        "O",
+        "C",
+        "O",
+        "A",
+        "R",
+        "T",
+        "A",
+        "D",
+        "A"
+      ]
+    ],
+    "words": [
+      "BOLSO",
+      "HORNO",
+      "ECO",
+      "RODILLO",
+      "LEVADURA",
+      "PISTA",
+      "SELLO",
+      "JAVIER",
+      "MAPA",
+      "NOCHE",
+      "CORTEZA",
+      "SECRETO",
+      "MASA",
+      "RUMOR",
+      "BANDEJA",
+      "LIMA"
+    ],
+    "wordPatterns": [
+      "BOLSO",
+      "HOR_O",
+      "ECO",
+      "RODILLO",
+      "LE_ADURA",
+      "PISTA",
+      "SELLO",
+      "JA_TER",
+      "MAPA",
+      "NOCHE",
+      "COR_EZA",
+      "SECRETO",
+      "MASA",
+      "RU_OR",
+      "BANDEJA",
+      "LIMA"
+    ],
+    "entries": [
+      {
+        "pattern": "BOLSO",
+        "answer": "BOLSO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 5,
+            "col": 0
+          },
+          {
+            "row": 6,
+            "col": 0
+          },
+          {
+            "row": 7,
+            "col": 0
+          },
+          {
+            "row": 8,
+            "col": 0
+          }
+        ]
+      },
+      {
+        "pattern": "HOR_O",
+        "answer": "HORNO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 3,
+            "col": 9
+          },
+          {
+            "row": 4,
+            "col": 9
+          },
+          {
+            "row": 5,
+            "col": 9
+          },
+          {
+            "row": 6,
+            "col": 9
+          },
+          {
+            "row": 7,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "ECO",
+        "answer": "ECO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 2
+          },
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 0,
+            "col": 4
+          }
+        ]
+      },
+      {
+        "pattern": "RODILLO",
+        "answer": "RODILLO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 8,
+            "col": 3
+          },
+          {
+            "row": 8,
+            "col": 4
+          },
+          {
+            "row": 8,
+            "col": 5
+          },
+          {
+            "row": 8,
+            "col": 6
+          },
+          {
+            "row": 8,
+            "col": 7
+          },
+          {
+            "row": 8,
+            "col": 8
+          },
+          {
+            "row": 8,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "LE_ADURA",
+        "answer": "LEVADURA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 6,
+            "col": 0
+          },
+          {
+            "row": 6,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 2
+          },
+          {
+            "row": 6,
+            "col": 3
+          },
+          {
+            "row": 6,
+            "col": 4
+          },
+          {
+            "row": 6,
+            "col": 5
+          },
+          {
+            "row": 6,
+            "col": 6
+          },
+          {
+            "row": 6,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "PISTA",
+        "answer": "PISTA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 1
+          },
+          {
+            "row": 1,
+            "col": 1
+          },
+          {
+            "row": 2,
+            "col": 1
+          },
+          {
+            "row": 3,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 1
+          }
+        ]
+      },
+      {
+        "pattern": "SELLO",
+        "answer": "SELLO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 5,
+            "col": 1
+          },
+          {
+            "row": 6,
+            "col": 1
+          },
+          {
+            "row": 7,
+            "col": 1
+          },
+          {
+            "row": 8,
+            "col": 1
+          },
+          {
+            "row": 9,
+            "col": 1
+          }
+        ]
+      },
+      {
+        "pattern": "JA_TER",
+        "answer": "JAVIER",
+        "presentInGrid": false,
+        "path": []
+      },
+      {
+        "pattern": "MAPA",
+        "answer": "MAPA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 3,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 5,
+            "col": 2
+          },
+          {
+            "row": 6,
+            "col": 3
+          }
+        ]
+      },
+      {
+        "pattern": "NOCHE",
+        "answer": "NOCHE",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 2,
+            "col": 3
+          },
+          {
+            "row": 2,
+            "col": 4
+          },
+          {
+            "row": 2,
+            "col": 5
+          },
+          {
+            "row": 2,
+            "col": 6
+          },
+          {
+            "row": 2,
+            "col": 7
+          }
+        ]
+      },
+      {
+        "pattern": "COR_EZA",
+        "answer": "CORTEZA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 0,
+            "col": 3
+          },
+          {
+            "row": 0,
+            "col": 4
+          },
+          {
+            "row": 0,
+            "col": 5
+          },
+          {
+            "row": 0,
+            "col": 6
+          },
+          {
+            "row": 0,
+            "col": 7
+          },
+          {
+            "row": 0,
+            "col": 8
+          },
+          {
+            "row": 0,
+            "col": 9
+          }
+        ]
+      },
+      {
+        "pattern": "SECRETO",
+        "answer": "SECRETO",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 7,
+            "col": 2
+          },
+          {
+            "row": 7,
+            "col": 3
+          },
+          {
+            "row": 7,
+            "col": 4
+          },
+          {
+            "row": 7,
+            "col": 5
+          },
+          {
+            "row": 7,
+            "col": 6
+          },
+          {
+            "row": 7,
+            "col": 7
+          },
+          {
+            "row": 7,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "MASA",
+        "answer": "MASA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 5,
+            "col": 3
+          },
+          {
+            "row": 5,
+            "col": 4
+          },
+          {
+            "row": 5,
+            "col": 5
+          },
+          {
+            "row": 5,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "RU_OR",
+        "answer": "RUMOR",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 4
+          },
+          {
+            "row": 1,
+            "col": 5
+          },
+          {
+            "row": 1,
+            "col": 6
+          },
+          {
+            "row": 1,
+            "col": 7
+          },
+          {
+            "row": 1,
+            "col": 8
+          }
+        ]
+      },
+      {
+        "pattern": "BANDEJA",
+        "answer": "BANDEJA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 4,
+            "col": 0
+          },
+          {
+            "row": 4,
+            "col": 1
+          },
+          {
+            "row": 4,
+            "col": 2
+          },
+          {
+            "row": 4,
+            "col": 3
+          },
+          {
+            "row": 4,
+            "col": 4
+          },
+          {
+            "row": 4,
+            "col": 5
+          },
+          {
+            "row": 4,
+            "col": 6
+          }
+        ]
+      },
+      {
+        "pattern": "LIMA",
+        "answer": "LIMA",
+        "presentInGrid": true,
+        "path": [
+          {
+            "row": 1,
+            "col": 0
+          },
+          {
+            "row": 1,
+            "col": 1
+          },
+          {
+            "row": 1,
+            "col": 2
+          },
+          {
+            "row": 1,
+            "col": 3
+          }
+        ]
+      }
+    ],
+    "missingWordRole": "killer"
+  },
+  "solution": {
+    "killer": "Javier",
+    "weapon": "Lima",
+    "scene": "Horno"
+  },
+  "finalExplanation": "Caso cerrado: Javier fue el responsable. La lima fue el arma y el crimen ocurrió junto al horno, dentro de la panadería.",
+  "source": {
+    "casePage": 51,
+    "puzzlePage": 52,
+    "solutionPage": 165,
+    "solutionSlot": 2
+  },
+  "importMeta": {
+    "status": "verified",
+    "gridMethod": "composite",
+    "patternsExtracted": 16,
+    "wordsPresentInGrid": 15,
+    "corrections": [],
+    "warnings": []
+  }
+}
