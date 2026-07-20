@@ -1032,6 +1032,9 @@ input:focus-visible {
 
 .deduction-board {
   position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   margin-top: 52px;
   padding: 26px 18px 20px;
   color: var(--paper);
@@ -1109,8 +1112,11 @@ input:focus-visible {
 
 .deduction-board__workspace {
   display: grid;
+  width: 100%;
+  min-width: 0;
   gap: 18px;
   padding-top: 20px;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .deduction-board__locked {
@@ -1165,6 +1171,8 @@ input:focus-visible {
 
 .letter-pool,
 .deduction-desk {
+  width: 100%;
+  max-width: 100%;
   min-width: 0;
 }
 
@@ -1182,6 +1190,7 @@ input:focus-visible {
   margin-bottom: 12px;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 12px;
   font-size: 0.6rem;
   font-weight: 700;
@@ -1202,14 +1211,23 @@ input:focus-visible {
 }
 
 .letter-pool__tiles {
-  display: flex;
+  display: grid;
+  width: 100%;
+  min-width: 0;
   min-height: 126px;
   align-content: flex-start;
-  flex-wrap: wrap;
   gap: 6px;
   padding: 11px;
   border: 1px dashed rgba(31, 37, 40, 0.42);
   background: rgba(243, 238, 228, 0.52);
+  grid-template-columns: repeat(auto-fit, minmax(37px, 1fr));
+}
+
+.letter-pool__tiles .letter-tile {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  flex-basis: auto;
 }
 
 .letter-tile {
@@ -1263,9 +1281,13 @@ input:focus-visible {
 .deduction-desk {
   display: grid;
   gap: 18px;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .deduction-draft {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   padding: 16px;
   border: 1px solid rgba(243, 238, 228, 0.4);
 }
@@ -1281,13 +1303,19 @@ input:focus-visible {
 
 .deduction-draft__line {
   display: flex;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   min-height: 62px;
   align-items: center;
   gap: 6px;
   overflow-x: auto;
+  overscroll-behavior-inline: contain;
   padding: 9px;
   border-bottom: 2px solid var(--paper);
   background: rgba(243, 238, 228, 0.05);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(243, 238, 228, 0.45) transparent;
 }
 
 .deduction-draft__line > span {
@@ -1308,18 +1336,20 @@ input:focus-visible {
 }
 
 .deduction-draft__actions {
-  display: flex;
+  display: grid;
   margin-top: 15px;
   align-items: center;
-  justify-content: space-between;
   gap: 12px;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .deduction-draft__actions .text-button {
   color: var(--paper);
+  justify-self: start;
 }
 
 .deduction-archive-button {
+  width: 100%;
   min-height: 40px;
   padding: 9px 12px 6px;
   cursor: pointer;
@@ -1339,6 +1369,9 @@ input:focus-visible {
 }
 
 .deduction-files {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   min-height: 130px;
   padding: 15px;
   color: var(--ink);
@@ -1359,6 +1392,8 @@ input:focus-visible {
 
 .deduction-files__list {
   display: grid;
+  width: 100%;
+  min-width: 0;
   min-height: 76px;
   gap: 10px;
 }
@@ -1366,6 +1401,10 @@ input:focus-visible {
 .deduction-file {
   display: grid;
   position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
   gap: 11px;
   padding: 12px;
   border: 1px solid var(--ink);
@@ -1389,6 +1428,7 @@ input:focus-visible {
 
 .deduction-file > div:first-child strong {
   display: block;
+  min-width: 0;
   overflow: hidden;
   margin-top: 2px;
   font-family: "Bebas Neue", sans-serif;
@@ -1396,10 +1436,12 @@ input:focus-visible {
   font-weight: 400;
   line-height: 1;
   text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .deduction-file__assign {
   display: flex;
+  flex: 0 0 auto;
   align-items: start;
   gap: 4px;
 }
@@ -2029,6 +2071,15 @@ input:focus-visible {
     width: 40px;
     height: 44px;
     flex-basis: 40px;
+  }
+
+  .deduction-draft__actions {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .deduction-archive-button {
+    width: auto;
   }
 }
 
